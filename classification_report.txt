@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+    Amrapali       1.00      1.00      1.00        18
+ Baiganpalli       0.90      0.95      0.93        20
+     Dasheri       1.00      0.94      0.97        18
+       Hapus       0.88      0.83      0.86        18
+       Kalmi       0.88      0.96      0.92        24
+       Kesar       1.00      0.96      0.98        24
+      Neelam       0.95      0.91      0.93        23
+      Ranwal       0.95      1.00      0.98        21
+
+    accuracy                           0.95       166
+   macro avg       0.95      0.94      0.95       166
+weighted avg       0.95      0.95      0.95       166
